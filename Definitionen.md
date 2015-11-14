@@ -1,6 +1,7 @@
 # Reguläre Ausdrücke
 Sei Σ ein Alphabet mit {(,),0/,∪,∗}∩Σ = 0/.
 Ein regulärer Ausdruck über einem Alphabet Σ ist ein Wort über dem Alphabet Σ∪{(,),0/,∪,∗}, das wie folgt erzeugt werden kann:
+
 1. Jedes Element von Σ ist ein regulärer Ausdruck.
 2. 0/ ist ein regulärer Ausdruck.
 3. Falls α und β reguläre Ausdrücke sind, dann ist (αβ) ein regulärer Ausdruck.
