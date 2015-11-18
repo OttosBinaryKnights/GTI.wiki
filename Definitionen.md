@@ -10,6 +10,8 @@ Ein regulärer Ausdruck über einem Alphabet Σ ist ein Wort über dem Alphabet 
 
 # Reguläre Sprachen
 
+Eine Sprache ist regulär, wenn es ein endlichen Automaten der Sprache existiert.
+
 ### Satz
 Die Klasse der durch reguläre Ausdrücke beschreibbaren Sprachen ist genau die Klasse der regulären Sprachen.
 
